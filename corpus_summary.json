@@ -1,0 +1,13 @@
+{
+  "natural_corpus": {
+    "files": 99,
+    "rows": 660,
+    "candidate_count_score_r": -0.01836120310216863
+  },
+  "formats": {
+    "n": 162,
+    "pearson": 0.6277064148118059,
+    "spearman": 0.5966393846197178,
+    "band_agreement": 0.8024691358024691
+  }
+}

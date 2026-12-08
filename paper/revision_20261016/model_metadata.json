@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-16",
+  "execution": "offline CPU; six torch threads",
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.1",
+    "nltk": "3.9.1",
+    "scikit-learn": "1.7.1",
+    "torch": "2.8.0",
+    "sentence-transformers": "5.1.2",
+    "transformers": "4.53.3"
+  },
+  "snapshots": {
+    "BAAI/bge-base-en-v1.5": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "sentence-transformers/multi-qa-mpnet-base-dot-v1": "17997f24dca0df1a4fed68894fb0e1e133e60482"
+  }
+}
